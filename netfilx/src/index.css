@@ -1,0 +1,20 @@
+@import "tailwindcss";
+body{
+  background-color: black;
+  color: white;
+}
+#home {
+  transition: color 0.3s ease; /* animate the color change */
+}
+
+#home:hover {
+  color: rgb(255, 62, 62);
+}
+
+#list{
+  transition: color 0.3s ease;
+}
+
+#list:hover{
+  color:rgb(255, 62, 62) ;
+}
